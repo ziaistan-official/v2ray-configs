@@ -97,14 +97,8 @@ jobs:
             echo 'No subscription changes.' | tee -a "$GITHUB_STEP_SUMMARY"
             exit 0
           fi
-          # Record ancestry without merging upstream's unprocessed feeds or README into the published tree.
-          parents=(-p HEAD)
-          if [[ "$UPSTREAM_SHA" != "$previous" ]]; then
-            git fetch --no-tags --depth=1 --filter=blob:none "$UPSTREAM_URL" "$UPSTREAM_SHA"
-            parents+=(-p "$UPSTREAM_SHA")
-          fi
 
-          commit=$(git commit-tree "$(git write-tree)" "${parents[@]}" -m 'Refresh subscriptions' \
+          commit=$(git commit-tree "$(git write-tree)" -p HEAD -m 'Refresh subscriptions' \
             -m "$(printf 'Upstream-Commit: %s\nGenerator-Tree: %s' "$UPSTREAM_SHA" "$GENERATOR_TREE")")
           git push origin "$commit:refs/heads/main"
           printf 'Published %s from upstream %s\n' "$commit" "$UPSTREAM_SHA"
