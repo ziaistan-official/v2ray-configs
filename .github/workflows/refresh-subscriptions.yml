@@ -1,0 +1,111 @@
+name: Refresh subscriptions
+
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/refresh-subscriptions.yml
+      - scripts/**
+      - tests/**
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-subscriptions
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.repository == 'ziaistan-official/v2ray-configs' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      UPSTREAM_URL: https://github.com/SoliSpirit/v2ray-configs.git
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          fetch-depth: 1
+
+      - name: Check upstream revision
+        id: upstream
+        run: |
+          set -euo pipefail
+          sha=$(git ls-remote --exit-code --refs "$UPSTREAM_URL" refs/heads/main | cut -f 1)
+          [[ "$sha" =~ ^[0-9a-f]{40}$ ]]
+          printf 'Trigger: `%s`\n\nUpstream revision: `%s`\n\n' "$GITHUB_EVENT_NAME" "$sha" >> "$GITHUB_STEP_SUMMARY"
+          printf 'Upstream main: %s\n' "$sha"
+          echo "sha=$sha" >> "$GITHUB_OUTPUT"
+          previous=$(git show -s --format='%(trailers:key=Upstream-Commit,valueonly)' HEAD)
+          generated_by=$(git show -s --format='%(trailers:key=Generator-Tree,valueonly)' HEAD)
+          generator=$(git rev-parse HEAD:scripts)
+          echo "generator=$generator" >> "$GITHUB_OUTPUT"
+          if [[ "$sha" == "$previous" && "$generator" == "$generated_by" && "$GITHUB_EVENT_NAME" == schedule ]]; then
+            echo 'Already up to date; nothing to publish.' | tee -a "$GITHUB_STEP_SUMMARY"
+            echo 'refresh=false' >> "$GITHUB_OUTPUT"
+          else
+            echo 'refresh=true' >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Fetch subscription data
+        if: steps.upstream.outputs.refresh == 'true'
+        env:
+          UPSTREAM_SHA: ${{ steps.upstream.outputs.sha }}
+        run: |
+          set -euo pipefail
+          upstream="$RUNNER_TEMP/upstream-v2ray-configs"
+          git init --quiet "$upstream"
+          git -C "$upstream" remote add origin "$UPSTREAM_URL"
+          git -C "$upstream" sparse-checkout set Countries Protocols Subscriptions
+          git -C "$upstream" fetch --no-tags --depth=1 --filter=blob:none origin "$UPSTREAM_SHA"
+          git -C "$upstream" checkout --quiet --detach FETCH_HEAD
+
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        if: steps.upstream.outputs.refresh == 'true'
+        with:
+          python-version: '3.12'
+
+      - name: Generate and verify subscriptions
+        if: steps.upstream.outputs.refresh == 'true'
+        env:
+          PROBE_TIMEOUT_SECONDS: '1.5'
+          PROBE_WORKERS: '96'
+        run: |
+          set -euo pipefail
+          python -m unittest discover -s tests
+          python scripts/brand_and_rank.py --upstream "$RUNNER_TEMP/upstream-v2ray-configs"
+          python scripts/brand_and_rank.py --validate-only
+
+      - name: Publish upstream revision
+        if: steps.upstream.outputs.refresh == 'true'
+        env:
+          UPSTREAM_SHA: ${{ steps.upstream.outputs.sha }}
+          GENERATOR_TREE: ${{ steps.upstream.outputs.generator }}
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A Countries Protocols Subscriptions all_configs.txt COUNTRY_SUBSCRIPTIONS.md
+          previous=$(git show -s --format='%(trailers:key=Upstream-Commit,valueonly)' HEAD)
+          generated_by=$(git show -s --format='%(trailers:key=Generator-Tree,valueonly)' HEAD)
+          if [[ "$UPSTREAM_SHA" == "$previous" && "$GENERATOR_TREE" == "$generated_by" ]] && git diff --cached --quiet; then
+            echo 'No subscription changes.' | tee -a "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          # Record ancestry without merging upstream's unprocessed feeds or README into the published tree.
+          parents=(-p HEAD)
+          if [[ "$UPSTREAM_SHA" != "$previous" ]]; then
+            git fetch --no-tags --depth=1 --filter=blob:none "$UPSTREAM_URL" "$UPSTREAM_SHA"
+            parents+=(-p "$UPSTREAM_SHA")
+          fi
+
+          commit=$(git commit-tree "$(git write-tree)" "${parents[@]}" -m 'Refresh subscriptions' \
+            -m "$(printf 'Upstream-Commit: %s\nGenerator-Tree: %s' "$UPSTREAM_SHA" "$GENERATOR_TREE")")
+          git push origin "$commit:refs/heads/main"
+          printf 'Published %s from upstream %s\n' "$commit" "$UPSTREAM_SHA"
+          printf 'Published [%s](%s/%s/commit/%s).\n' "${commit:0:10}" "$GITHUB_SERVER_URL" "$GITHUB_REPOSITORY" "$commit" >> "$GITHUB_STEP_SUMMARY"
