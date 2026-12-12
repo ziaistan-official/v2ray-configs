@@ -11,7 +11,6 @@ Use individual countries or the [combined feed](https://raw.githubusercontent.co
 | Ziaistan 🇦🇺 Australia | <https://raw.githubusercontent.com/ziaistan-official/v2ray-configs/main/Countries/Australia.txt> |
 | Ziaistan 🇦🇹 Austria | <https://raw.githubusercontent.com/ziaistan-official/v2ray-configs/main/Countries/Austria.txt> |
 | Ziaistan 🇦🇿 Azerbaijan | <https://raw.githubusercontent.com/ziaistan-official/v2ray-configs/main/Countries/Azerbaijan.txt> |
-| Ziaistan 🇧🇾 Belarus | <https://raw.githubusercontent.com/ziaistan-official/v2ray-configs/main/Countries/Belarus.txt> |
 | Ziaistan 🇧🇪 Belgium | <https://raw.githubusercontent.com/ziaistan-official/v2ray-configs/main/Countries/Belgium.txt> |
 | Ziaistan 🇧🇿 Belize | <https://raw.githubusercontent.com/ziaistan-official/v2ray-configs/main/Countries/Belize.txt> |
 | Ziaistan 🇧🇦 Bosnia and Herzegovina | <https://raw.githubusercontent.com/ziaistan-official/v2ray-configs/main/Countries/Bosnia_And_Herzegovina.txt> |
@@ -46,10 +45,10 @@ Use individual countries or the [combined feed](https://raw.githubusercontent.co
 | Ziaistan 🇰🇿 Kazakhstan | <https://raw.githubusercontent.com/ziaistan-official/v2ray-configs/main/Countries/Kazakhstan.txt> |
 | Ziaistan 🇰🇪 Kenya | <https://raw.githubusercontent.com/ziaistan-official/v2ray-configs/main/Countries/Kenya.txt> |
 | Ziaistan 🇱🇻 Latvia | <https://raw.githubusercontent.com/ziaistan-official/v2ray-configs/main/Countries/Latvia.txt> |
-| Ziaistan 🇱🇾 Libya | <https://raw.githubusercontent.com/ziaistan-official/v2ray-configs/main/Countries/Libya.txt> |
 | Ziaistan 🇱🇮 Liechtenstein | <https://raw.githubusercontent.com/ziaistan-official/v2ray-configs/main/Countries/Liechtenstein.txt> |
 | Ziaistan 🇱🇹 Lithuania | <https://raw.githubusercontent.com/ziaistan-official/v2ray-configs/main/Countries/Lithuania.txt> |
 | Ziaistan 🇱🇺 Luxembourg | <https://raw.githubusercontent.com/ziaistan-official/v2ray-configs/main/Countries/Luxembourg.txt> |
+| Ziaistan 🇲🇴 Macao | <https://raw.githubusercontent.com/ziaistan-official/v2ray-configs/main/Countries/Macao.txt> |
 | Ziaistan 🇲🇾 Malaysia | <https://raw.githubusercontent.com/ziaistan-official/v2ray-configs/main/Countries/Malaysia.txt> |
 | Ziaistan 🇲🇹 Malta | <https://raw.githubusercontent.com/ziaistan-official/v2ray-configs/main/Countries/Malta.txt> |
 | Ziaistan 🇲🇺 Mauritius | <https://raw.githubusercontent.com/ziaistan-official/v2ray-configs/main/Countries/Mauritius.txt> |
