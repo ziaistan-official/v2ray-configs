@@ -55,7 +55,6 @@ Use individual countries or the [combined feed](https://raw.githubusercontent.co
 | Ziaistan 🇳🇱 Netherlands | <https://raw.githubusercontent.com/ziaistan-official/v2ray-configs/main/Countries/The_Netherlands.txt> |
 | Ziaistan 🇳🇿 New Zealand | <https://raw.githubusercontent.com/ziaistan-official/v2ray-configs/main/Countries/New_Zealand.txt> |
 | Ziaistan 🇳🇪 Niger | <https://raw.githubusercontent.com/ziaistan-official/v2ray-configs/main/Countries/Niger.txt> |
-| Ziaistan 🇳🇬 Nigeria | <https://raw.githubusercontent.com/ziaistan-official/v2ray-configs/main/Countries/Nigeria.txt> |
 | Ziaistan 🇲🇰 North Macedonia | <https://raw.githubusercontent.com/ziaistan-official/v2ray-configs/main/Countries/North_Macedonia.txt> |
 | Ziaistan 🇳🇴 Norway | <https://raw.githubusercontent.com/ziaistan-official/v2ray-configs/main/Countries/Norway.txt> |
 | Ziaistan 🇵🇰 Pakistan | <https://raw.githubusercontent.com/ziaistan-official/v2ray-configs/main/Countries/Pakistan.txt> |
