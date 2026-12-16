@@ -11,6 +11,7 @@ Use individual countries or the [combined feed](https://raw.githubusercontent.co
 | Ziaistan 🇦🇺 Australia | <https://raw.githubusercontent.com/ziaistan-official/v2ray-configs/main/Countries/Australia.txt> |
 | Ziaistan 🇦🇹 Austria | <https://raw.githubusercontent.com/ziaistan-official/v2ray-configs/main/Countries/Austria.txt> |
 | Ziaistan 🇦🇿 Azerbaijan | <https://raw.githubusercontent.com/ziaistan-official/v2ray-configs/main/Countries/Azerbaijan.txt> |
+| Ziaistan 🇧🇾 Belarus | <https://raw.githubusercontent.com/ziaistan-official/v2ray-configs/main/Countries/Belarus.txt> |
 | Ziaistan 🇧🇪 Belgium | <https://raw.githubusercontent.com/ziaistan-official/v2ray-configs/main/Countries/Belgium.txt> |
 | Ziaistan 🇧🇿 Belize | <https://raw.githubusercontent.com/ziaistan-official/v2ray-configs/main/Countries/Belize.txt> |
 | Ziaistan 🇧🇦 Bosnia and Herzegovina | <https://raw.githubusercontent.com/ziaistan-official/v2ray-configs/main/Countries/Bosnia_And_Herzegovina.txt> |
@@ -33,6 +34,7 @@ Use individual countries or the [combined feed](https://raw.githubusercontent.co
 | Ziaistan 🇬🇷 Greece | <https://raw.githubusercontent.com/ziaistan-official/v2ray-configs/main/Countries/Greece.txt> |
 | Ziaistan 🇭🇰 Hong Kong | <https://raw.githubusercontent.com/ziaistan-official/v2ray-configs/main/Countries/Hong_Kong.txt> |
 | Ziaistan 🇭🇺 Hungary | <https://raw.githubusercontent.com/ziaistan-official/v2ray-configs/main/Countries/Hungary.txt> |
+| Ziaistan 🇮🇸 Iceland | <https://raw.githubusercontent.com/ziaistan-official/v2ray-configs/main/Countries/Iceland.txt> |
 | Ziaistan 🇮🇳 India | <https://raw.githubusercontent.com/ziaistan-official/v2ray-configs/main/Countries/India.txt> |
 | Ziaistan 🇮🇩 Indonesia | <https://raw.githubusercontent.com/ziaistan-official/v2ray-configs/main/Countries/Indonesia.txt> |
 | Ziaistan 🇮🇷 Iran | <https://raw.githubusercontent.com/ziaistan-official/v2ray-configs/main/Countries/Iran.txt> |
