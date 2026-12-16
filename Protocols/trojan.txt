@@ -23,8 +23,6 @@ trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@66.163.127.154:443?security=tls&insecu
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@66.163.127.225:443?security=tls&amp;sni=cdn.indyourperfectremotetechjobfromthecomfortofhome.com&amp;type=tcp&amp;headerType=none#Ziaistan%20🇺🇸%20United%20States
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@66.163.127.225:443?security=tls&sni=cdn.indyourperfectremotetechjobfromthecomfortofhome.com&type=tcp&headerType=none#Ziaistan%20🇺🇸%20United%20States
 trojan://123456@104.18.35.86:2096?allowInsecure=1&sni=321dfbc6.uir-9i6.pages.dev&type=ws&host=321dfbc6.uir-9i6.pages.dev&path=/#Ziaistan%20🇺🇸%20United%20States
-trojan://38208e6f-9957-403d-a363-ab64e9664262@op.bcv1.com:11000/?type=tcp&security=tls&sni=www.biliimg.com&allowInsecure=1&fp=chrome#Ziaistan%20🇺🇸%20United%20States
-trojan://38208e6f-9957-403d-a363-ab64e9664262@op.bcv1.com:11000?allowInsecure=1&sni=www.biliimg.com#Ziaistan%20🇺🇸%20United%20States
 trojan://3c4e10af98c30972@23.247.137.64:443?mode=gun&amp;security=tls&amp;fp=chrome&amp;type=grpc&amp;serviceName=db&amp;sni=n2.gladns.com#Ziaistan%20🇺🇸%20United%20States
 trojan://44e660b0ee21cf3ac66aee2c08af85d2@160.16.107.37:3169?security=tls&amp;headerType=none&amp;type=tcp&amp;sni=www.nintendogames.net#Ziaistan%20🇯🇵%20Japan
 trojan://5931134d1cde66bf83a54acdfebe7ab2@47.250.84.25:443?#Ziaistan%20🇲🇾%20Malaysia
@@ -107,7 +105,6 @@ trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@217.217.222.230:20003?allowInsecur
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@217.217.222.230:20003?sni=hk.catxstar.com#Ziaistan%20🇪🇸%20Spain
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@217.217.222.230:20003?sni=hk.catxstar.com&type=tcp#Ziaistan%20🇪🇸%20Spain
 trojan://dHv013vydkcElOjBP24jhj@107.174.218.92:8443?sni=107.174.218.92&type=tcp#Ziaistan%20🇺🇸%20United%20States
-trojan://da2ba9e8-dccd-44a5-ac80-dacbe128609c@op.bcv1.com:11000?allowInsecure=1&sni=www.biliimg.com#Ziaistan%20🇺🇸%20United%20States
 trojan://de4dbc41-fe13-4498-b5b4-083e451270f6@89.116.46.68:443?path=/my-wbv&security=tls&insecure=0&host=zaintest.vuclip.com.cyylr.eu.cc&type=ws&allowInsecure=0&sni=zaintest.vuclip.com.cyylr.eu.cc#Ziaistan%20🇩🇪%20Germany
 trojan://humanity@104.17.44.17:443?path=%2Fassignment&security=tls&alpn=http%2F1.1&fm=%7B%22tcp%22%3A%20%5B%7B%22type%22%3A%20%22fragment%22%2C%20%22settings%22%3A%20%7B%22packets%22%3A%20%22tlshello%22%2C%20%22lengths%22%3A%20%5B%220%22%2C%20%22104%22%2C%20%221%22%5D%2C%20%22delays%22%3A%20%5B%220%22%5D%2C%20%22maxSplit%22%3A%20%220%22%7D%7D%2C%7B%22type%22%3A%20%22fragment%22%2C%20%22settings%22%3A%20%7B%22packets%22%3A%20%221-1%22%2C%20%22lengths%22%3A%20%5B%22114%22%2C%20%221%22%5D%2C%20%22delays%22%3A%20%5B%221%22%5D%2C%20%22maxSplit%22%3A%20%2211%22%7D%7D%5D%7D&insecure=0&host=www.pleadcourt.org&fp=unsafe&type=ws&allowInsecure=0&sni=www.pleadcourt.org#Ziaistan%20🇺🇸%20United%20States
 trojan://humanity@104.18.152.219:443?security=tls&amp;sni=www.ignitelimit.com&amp;type=ws&amp;path=/assignment&amp;Host=www.ignitelimit.com#Ziaistan%20🇺🇸%20United%20States
