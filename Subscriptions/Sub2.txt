@@ -22,9 +22,7 @@ vless://a5b7a59c-d4cd-4a07-a984-cf5c966e33c9@143.246.138.130:443?path=/oauth2/au
 vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@195.206.235.232:443?mode=gun&security=reality&encryption=none&pbk=zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE&fp=chrome&type=grpc&serviceName=5b79e8a94241&sni=15b171g.nl7.h1clayd.click&sid=50a749f0eccb628c#Ziaistan%20🇱🇹%20Lithuania
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@15.236.102.195:22222?encryption=none&security=none&type=tcp#Ziaistan%20🇫🇷%20France
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@15.236.102.195:22223?encryption=none&security=none&type=tcp#Ziaistan%20🇫🇷%20France
-vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.238:8443?security=tls&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=6b128932-v4.cervantes.org.uk#Ziaistan%20🇰🇿%20Kazakhstan
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.181:8080#Ziaistan%20🇬🇧%20United%20Kingdom
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.90:19999#Ziaistan%20🇮🇹%20Italy
 vless://b341c4f6-d1e1-498c-a814-92d739c80bd2@smart2.khinikadze.com:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=qq&pbk=lIZbI6KG18rkVDyMhLo7e6KvmffxR6fvFNzzC-O9vT8&sni=smart2.khinikadze.com#Ziaistan%20🇺🇸%20United%20States
 vless://cb42c4e1-bf58-4236-b2ca-80683b1f2562@47.77.239.41:443?security=tls&encryption=none&insecure=0&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=47.77.239.41#Ziaistan%20🇺🇸%20United%20States
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp6UlpOQnN6WXlXbzU@198.244.167.206:8388#Ziaistan%20🇬🇧%20United%20Kingdom
@@ -43,7 +41,6 @@ vless://54269103-6299-4578-bcd2-6e00bf22c66f@177.3.252.240:8443?flow=xtls-rprx-v
 ss://2022-blake3-chacha20-poly1305:0F8GhH%2FjD27Oi%2BfaV0xw4cNcv7VVSaXr5ZWdUxEePhE%3D@34.250.250.116:443#Ziaistan%20🇮🇪%20Ireland
 ss://2022-blake3-chacha20-poly1305:0F8GhH%2FjD27Oi%2BfaV0xw4cNcv7VVSaXr5ZWdUxEePhE%3D@34.253.233.209:443#Ziaistan%20🇮🇪%20Ireland
 ss://2022-blake3-chacha20-poly1305:8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y%3D@18.199.160.93:443#Ziaistan%20🇩🇪%20Germany
-ss://2022-blake3-chacha20-poly1305:Cg2Dw4OhdBZhqbeO9ZTA3g%2FGk%2FAvsrYZGhAJeGnQIx4%3D@52.56.39.250:443#Ziaistan%20🇬🇧%20United%20Kingdom
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.216:8080#Ziaistan%20🇬🇧%20United%20Kingdom
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.45:19999#Ziaistan%20🇳🇱%20Netherlands
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.63:19999#Ziaistan%20🇳🇱%20Netherlands
@@ -54,7 +51,6 @@ vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@51.158.206.34:23576?encryption=none
 vless://7c179faf-f0cb-4472-b5be-7682a23707b4@43.165.5.27:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.microsoft.com&fp=chrome&pbk=FtcYfXkdV1DuKXGGbG_UbJmyq1Pf1skJ_0g3DIOZARU&sid=2f259235&spx=%2F&type=tcp&headerType=none&host=#Ziaistan%20🇩🇪%20Germany
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@51.44.94.145:22223?encryption=none&security=none&type=tcp&headerType=none#Ziaistan%20🇫🇷%20France
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpncHczY2hiaTFicXVjZTBz@54.39.96.233:8080#Ziaistan%20🇨🇦%20Canada
-trojan://humanity@91.193.58.77:443?security=tls&sni=www.calmloud.com&type=ws&path=/assignment&Host=www.calmloud.com#Ziaistan%20🇬🇧%20United%20Kingdom
 vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@62.210.91.2:23576?security=reality&encryption=none&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=fuck.rkn#Ziaistan%20🇫🇷%20France
 vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.251:8443?security=tls&encryption=none&insecure=0&host=SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray&headerType=none&fp=edge&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=6b128932-v4.cervantes.org.uk#Ziaistan%20🇰🇿%20Kazakhstan
 vless://da252e28-741d-41d5-b6c6-c0a515962173@198.202.211.1:2096?encryption=none&host=zyx4stgz71g3etl.zuga36jzvs.workers.dev&path=/eyJqdW5rIjoidUJSNEdPeWpZQWwwcyIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0=&security=tls&sni=zyx4stgz71g3etl.zuga36jzvs.workers.dev&type=ws#Ziaistan%20🇺🇸%20United%20States
