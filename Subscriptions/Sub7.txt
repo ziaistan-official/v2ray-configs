@@ -15,7 +15,6 @@ vless://3716f057-f2d3-4924-8998-7a5729af7304@81.90.17.116:777?mode=gun&security=
 vless://43875cea-4940-4e9c-8362-b3858171968f@143.246.202.102:8010?mode=auto&path=%2Fxh&security=tls&alpn=h2&encryption=none&host=ch2.skskks.top&fp=chrome&type=xhttp&sni=ch2.skskks.top#Ziaistan%20🇺🇸%20United%20States
 ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.17.125:5555#Ziaistan%20🇯🇵%20Japan
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.211.128.146:5555#Ziaistan%20🇯🇵%20Japan
-vless://8b249611-ff4e-4fbd-95e4-26d850c33e3e@192.144.78.193:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=dipper-and-mabel.mult-fandom.ru&pbk=Z-v1tBIQpFBfedRUOeHovEVL6Y22KmrBrDWY23cgtAI&sid=40e6329a4170cdc0&fp=firefox#Ziaistan%20🇰🇷%20South%20Korea
 ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.9.21:5555#Ziaistan%20🇯🇵%20Japan
 vless://fbe22815-0718-4eae-816f-e91c67d15b54@185.125.50.21:2096?path=%2Fcdn%2Fv3%2Flive&security=tls&encryption=none&insecure=0&fp=firefox&type=ws&allowInsecure=0&sni=st3b6e5.rumedia-cdn.com#Ziaistan%20🇩🇪%20Germany
 vmess://eyJhZGQiOiI2Ny4yMjAuOTUuMyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiJmOGM4ZGMzZC0wZDM3LTQ2YjAtOGIzNC1hNzIzMjg4MmZjZmUiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicGNzIjoiIiwicG9ydCI6IjE4MDAwIiwicHMiOiJaaWFpc3RhbiDwn4e68J+HuCBVbml0ZWQgU3RhdGVzIiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6Im5vbmUiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwidmNuIjoiIn0=
@@ -115,7 +114,6 @@ vmess://eyJhZGQiOiI2Ny4yMjAuOTUuMyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0
 vless://c265c336-cd1a-4a1b-8ad4-861e1416e618@185.156.110.20:880?security=none&encryption=mlkem768x25519plus.native.0rtt.Jj83QW2a3F-Qxy1YVVjm63_xqdMtM1eeCBGwzSGVZVw&headerType=none&type=tcp#Ziaistan%20🇭🇷%20Croatia
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.162:443?spx=%2F%3FTELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM#Ziaistan%20🇬🇧%20United%20Kingdom
 vless://63c5f8b3-3d3d-46a9-ae1f-58635cdaf891@185.121.179.122:443?security=reality&encryption=none&pbk=wpZDT_592emHu309qN-7-qceofbMJzoAdIx9m9RFJGg&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=de.stream-node6.com&sid=98753667b2406829#Ziaistan%20🇺🇸%20United%20States
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTppam9Vd2Zkbmt6N21YNHBXZGtTcG1FaXhUWkN0MlRSbTFKRHI0QlNhQkFXa0x4WUdvWEJIWGFkRktZNUQ1WmZvVlR3cXN4NDZqQ21FVURuUVVpekpEWXJNN0I1YW5obnU@23.230.52.119:42878#Ziaistan%20🇺🇸%20United%20States
 ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@141.98.101.178:443#Ziaistan%20🇬🇧%20United%20Kingdom
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.176.204.18:19999#Ziaistan%20🇬🇧%20United%20Kingdom
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.81:19999#Ziaistan%20🇳🇱%20Netherlands
