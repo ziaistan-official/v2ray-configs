@@ -49,7 +49,7 @@ vless://ae527499-2ff4-4ea1-84a8-701183095dc1@87.120.106.147:443?mode=auto&path=%
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@109.104.152.88:19999#Ziaistan%20🇺🇸%20United%20States
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@142.214.215.218:19999#Ziaistan%20🇺🇸%20United%20States
 vless://41ec94ff-d613-43e7-8dbd-ecafa037e74a@5.104.74.56:8443?security=reality&encryption=none&pbk=puUw2FjD9eKsQ03-2VUlZFVIfUHMdyC3DJfY-F9GqUk&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=forum-nl3-p1.ovchinkasp.ru&sid=6ae2164ee00388c7#Ziaistan%20🇵🇱%20Poland
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@87.83.235.9:19999#Ziaistan%20🇬🇧%20United%20Kingdom
+vless://870b0f3f-fb1b-400c-98e9-49a5ea0e9188@ci.cloudof1.ir:2053?encryption=none&security=none&type=tcp#Ziaistan%20🇩🇪%20Germany
 vless://ae527499-2ff4-4ea1-84a8-701183095dc1@5.8.93.203:443?mode=auto&path=%2F&security=reality&encryption=none&pbk=iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM&host=www.samsung.com&fp=chrome&type=xhttp&sni=www.samsung.com#Ziaistan%20🇺🇸%20United%20States
 vmess://eyJhZGQiOiIxNTQuNDcuMTkuMjI1IiwiYWlkIjoiMCIsImFscG4iOiIiLCJjcCI6IiIsImNzIjoiIiwiZGlhbE1vZGUiOiIiLCJlc3IiOiIiLCJmcCI6IiIsImhvc3QiOiJ4bWZobHB5LmNvbSIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBjcyI6IiIsInBvcnQiOiIxMjcwIiwicHMiOiJaaWFpc3RhbiDwn4em8J+HuSBBdXN0cmlhIiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6InRscyIsInR1dCI6IiIsInR5cGUiOiJub25lIiwidiI6IjIiLCJ2Y24iOiIifQ==
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@188.208.51.18:19999#Ziaistan%20🇺🇸%20United%20States
@@ -77,7 +77,6 @@ vless://b771804e-a62c-429f-a56c-9f0a452d8f6e@185.122.167.103:59130?security=real
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToyOVpaWFZhMzR4N3NDNDh3OUZLUTU0VUtIaUpKR1RWZ0tGcHBCUmd2aUxyVkNBWVZWeUtaZEQzb2JicGpDeWszMVY1YjJHMmQ3eHpxbWFQQkZkY2hlQ1ZCOVVRNFpnaEY@156.67.120.205:51628#Ziaistan%20🇵🇱%20Poland
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.88.106.73:19999#Ziaistan%20🇸🇬%20Singapore
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@176.116.32.18:19999#Ziaistan%20🇺🇸%20United%20States
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@178.94.213.9:19999#Ziaistan%20🇺🇦%20Ukraine
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@178.94.237.9:19999#Ziaistan%20🇭🇰%20Hong%20Kong
 vless://035751c7-260e-5884-aba8-9f50273e0830@93.152.211.149:443?security=reality&encryption=none&pbk=kgngbzTtv6RbWXRn8xlSZNkx6HUw-u1wbSXl8VF0ZyA&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=www.uni-goettingen.de&sid=665d61a5#Ziaistan%20🇺🇸%20United%20States
 vless://62deeb41-1e34-49e7-9b95-a06f31adce47@80.173.69.130:8443?security=reality&encryption=none&pbk=1SCVqx_7s9OAUBQwBXNpLkHsUuCz88hbdYdXdVIp5GE&host=%2F%3FTelegram---i10VPN&headerType=none&fp=qq&type=tcp&flow=xtls-rprx-vision&sni=www.google.com&sid=a294e6ef57920b32#Ziaistan%20🇪🇸%20Spain

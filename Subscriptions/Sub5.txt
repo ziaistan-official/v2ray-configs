@@ -22,7 +22,7 @@ vmess://eyJhZGQiOiIxMDQuMjEuMy45OSIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.61:8080?#Ziaistan%20🇬🇧%20United%20Kingdom
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.215.132.18:19999?#Ziaistan%20🇺🇸%20United%20States
 ss://YWVzLTI1Ni1nY206a0RXdlhZWm9UQmNHa0M0@15.204.233.41:8882#Ziaistan%20🇺🇸%20United%20States
-ss://2022-blake3-chacha20-poly1305:%2BSwuws7mvR4pbA6jXQMD2jNPg0A9xX%2FOzu%2BaHYTMdvg%3D@15.224.211.68:443#Ziaistan%20🇺🇸%20United%20States
+ss://2022-blake3-chacha20-poly1305:%2BSwuws7mvR4pbA6jXQMD2jNPg0A9xX%2FOzu%2BaHYTMdvg%3D@15.224.211.68:443#Ziaistan%20🇫🇷%20France
 ss://2022-blake3-chacha20-poly1305:8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y%3D@18.185.110.115:443#Ziaistan%20🇩🇪%20Germany
 vless://03a13bad-1d9a-4645-b00f-94716722a6ab@185.198.247.241:8443?encryption=none&type=xhttp&security=tls&sni=nl4-edge102.zelviroi.org&fp=edge&alpn=h2%2Chttp%2F1.1&path=%2Fwatch%2Flive%2F&host=nl4-edge102.zelviroi.org&mode=stream-one&extra=%7B%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A0%2C%22maxConnections%22%3A3%2C%22hKeepAlivePeriod%22%3A0%2C%22hMaxRequestTimes%22%3A%22600-900%22%2C%22hMaxReusableSecs%22%3A%221800-3000%22%7D%2C%22xPaddingBytes%22%3A%22100-1000%22%7D#Ziaistan%20🇮🇹%20Italy
 vless://4777d90d-265b-4927-a0d1-63f36ed1421c@94.241.172.107:443?mode=packet-up&pcs=67fa1e374feaeb232157317d6ace682475cb1a826e0cf8657151a254681aed62&path=/assets/nl02/&security=tls&alpn=h2,http/1.1&encryption=none&insecure=0&fp=chrome&type=xhttp&allowInsecure=0&sni=94.241.172.107#Ziaistan%20🇬🇷%20Greece
