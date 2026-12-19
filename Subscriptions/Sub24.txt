@@ -1,3 +1,5 @@
+vless://8f704ed6-9a1a-4d04-94dd-1bff501716de@85.90.197.220:443?security=reality&type=tcp&packetEncoding=xudp&sni=www.cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=94acb54627612d43&pbk=biNcdU5mywtNw-KyPpLHindBxdEyAolT1WJ26N0b7y4&encryption=none#Ziaistan%20🇺🇸%20United%20States
+vless://8fa24e05-b703-4c42-b521-b7bddbacd476@139.100.213.138:14443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=139.100.213.138&fp=chrome&security=reality&pbk=A7jp09RzW0qdxfqH-lZmibA6WZRseImQ8tqwuRix2B4&sid=e2d87e9815c5a3cf#Ziaistan%20🇫🇷%20France
 vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@141.144.196.65:62145?encryption=none&security=none&type=tcp#Ziaistan%20🇳🇱%20Netherlands
 vless://8fdeb819-df0c-456d-9a1d-e3a9950ece4d@146.75.57.7:443?pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&encryption=none&insecure=0&host=copy_az_channel_NUFiLTER_17i.global.ssl.fastly.net.&type=ws&allowInsecure=0&sni=cdn.akamai.steamstatic.com#Ziaistan%20🇺🇸%20United%20States
 vless://8fdeb819-df0c-456d-9a1d-e3a9950ece4d@199.232.78.159:443?pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&security=tls&encryption=none&insecure=0&host=copy_az_channel_NUFiLTER_s.global.ssl.fastly.net&type=ws&allowInsecure=0&sni=cdn.akamai.steamstatic.com#Ziaistan%20🇺🇸%20United%20States
@@ -7,6 +9,7 @@ vless://8fdeb819-df0c-456d-9a1d-e3a9950ece4d@199.232.78.159:443?pcs=cd6e838b9bfe
 vless://8fdeb819-df0c-456d-9a1d-e3a9950ece4d@199.232.78.160:443?pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&security=tls&encryption=none&insecure=0&host=copy_az_channel_NUFiLTER_ss.global.ssl.fastly.net.&type=ws&allowInsecure=0&sni=cdn.akamai.steamstatic.com#Ziaistan%20🇺🇸%20United%20States
 vless://8fdf6dde-a1ca-456d-9b18-86b74d5768e6@45.131.212.23:443?encryption=none&security=reality&type=tcp&sni=sellflow.org&fp=chrome&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&flow=xtls-rprx-vision#Ziaistan%20🇳🇱%20Netherlands
 vless://8ff2bb44-990f-4a51-93c5-125f9b00accd@77.110.127.191:9443?path=/pourya&security=none&encryption=none&type=ws#Ziaistan%20🇩🇪%20Germany
+vless://9015f0bc-2053-4ca1-9b9b-a018b97b32d2@144.31.125.60:443?security=reality&encryption=none&pbk=SVgtyuD9khylgHuB0treGekxVSHPOS-wPZTNHUf6zj8&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.intel.com&sid=85c86a9863#Ziaistan%20🇺🇸%20United%20States
 vless://9045d71f-4157-4cbd-a129-f7992926f4b6@129.146.138.113:58?encryption=none&security=none&type=tcp&headerType=none#Ziaistan%20🇺🇸%20United%20States
 vless://906be882-7f16-47c3-8702-59db2ada9688@2.26.82.237:443?encryption=none&fp=&pbk=VmBEjLUpiEnoNIaPNGDfVPIOzH_ktSDdsGGAvissxgI&security=reality&serviceName=grpc&sni=speed.cloudflare.com&type=grpc#Ziaistan%20🇬🇧%20United%20Kingdom
 vless://909c8a7c-a7d4-4e2a-b2ec-775f436ce229@193.124.94.101:443?security=reality&encryption=none&pbk=lxTQST37knG1eCPA0UscdPHzTmSnMgito5r4o0vZils&headerType=none&fp=chrome&spx=/?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&type=tcp&flow=xtls-rprx-vision&sni=promo-digital.wb.ru&sid=4e9b7a1c5f3d2e68#Ziaistan%20🇨🇿%20Czechia
@@ -136,16 +139,11 @@ vless://MiMiTDL@91.107.253.205:5613?mode=stream-one&path=/index.php?TELEGRAM--B2
 vless://MiMiTdL@62.60.222.174:443?mode=stream-one&path=/index.php&security=reality&encryption=mlkem768x25519plus.native.0rtt.0TYsub5IwElLEXQb7fAIaK6NCqzltXfufSB9GXWX5k0&extra=%7B%22mode%22:%22stream-one%22,%22xPaddingBytes%22:%22100-1000%22%7D&pbk=TOkCRZCKG9Dyz667DlXzpj6855eUyWUC6TH-M5AIeV0&fp=chrome&spx=/ff0256074f711cc&type=xhttp&sni=www.microsoft.com&sid=362a3a4331#Ziaistan%20🇮🇷%20Iran
 vless://MimiTdL@116.203.1.152:23746?security=none&encryption=mlkem768x25519plus.native.0rtt.hOWjPUP938QjjGvY0Fp6b7uMs0Y7Q-9XvJ2jBO-061Y&host=cloud.steampowered.com&headerType=http&type=tcp#Ziaistan%20🇩🇪%20Germany
 vless://My-chanel-Telegram-ATOVPN@217.179.5.241:38272?encryption=none&fp=chrome&pbk=GhqmOHRlqY0BAmDHPXmXi3t56rijvnZN0Ax-pGVVBHc&security=reality&sid=5a4f5a&sni=www-ams.samsung.com&spx=/be23d020ca6fce6&support-x25519mlkem768=true&type=tcp#Ziaistan%20🇬🇧%20United%20Kingdom
-ss://2022-blake3-aes-256-gcm:hEzBZw%2BS3SFV5kRjyKhvnfu7NASZXlfkzCosaqj%2Bios%3D%3A6G4o78umabIAHWtUS%2FwvWmT8EGLQ1FZkQ7M0iB04SAg%3D@206.1.103.120:24374?type=tcp#Ziaistan%20🇧🇷%20Brazil
-ss://2022-blake3-aes-256-gcm:hEzBZw%2BS3SFV5kRjyKhvnfu7NASZXlfkzCosaqj%2Bios%3D%3ACIGAOWB9WI6ThC%2BrRufkyyEld6B5Z0AUICHiXPXfYHg%3D@206.1.103.120:24374?type=tcp#Ziaistan%20🇧🇷%20Brazil
-ss://2022-blake3-aes-256-gcm:hEzBZw%2BS3SFV5kRjyKhvnfu7NASZXlfkzCosaqj%2Bios%3D%3ASSdtSE3r9XCSb%2F5D0tkvScw8YknCRf9Q%2BxL6TZY416o%3D@206.1.103.120:24374?type=tcp#Ziaistan%20🇧🇷%20Brazil
-ss://2022-blake3-chacha20-poly1305:%2BSwuws7mvR4pbA6jXQMD2jNPg0A9xX%2FOzu%2BaHYTMdvg%3D@15.237.187.247:443?udp=1#Ziaistan%20🇫🇷%20France
-ss://2022-blake3-chacha20-poly1305:%2BSwuws7mvR4pbA6jXQMD2jNPg0A9xX%2FOzu%2BaHYTMdvg%3D@35.180.21.50:443?udp=1#Ziaistan%20🇫🇷%20France
-ss://2022-blake3-chacha20-poly1305:0F8GhH%2FjD27Oi%2BfaV0xw4cNcv7VVSaXr5ZWdUxEePhE%3D@3.254.102.136:443#Ziaistan%20🇮🇪%20Ireland
 ss://2022-blake3-chacha20-poly1305:8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y%3D@8.220.81.25:443#Ziaistan%20🇩🇪%20Germany
 ss://2022-blake3-chacha20-poly1305:Cg2Dw4OhdBZhqbeO9ZTA3g%2FGk%2FAvsrYZGhAJeGnQIx4%3D@18.171.190.71:443#Ziaistan%20🇬🇧%20United%20Kingdom
 ss://2022-blake3-chacha20-poly1305:%2BSwuws7mvR4pbA6jXQMD2jNPg0A9xX%2FOzu%2BaHYTMdvg%3D@13.39.158.181:443#Ziaistan%20🇫🇷%20France
 ss://2022-blake3-chacha20-poly1305:%2BSwuws7mvR4pbA6jXQMD2jNPg0A9xX%2FOzu%2BaHYTMdvg%3D@15.188.78.80:443#Ziaistan%20🇫🇷%20France
+ss://2022-blake3-chacha20-poly1305:%2BSwuws7mvR4pbA6jXQMD2jNPg0A9xX%2FOzu%2BaHYTMdvg%3D@15.224.211.68:443#Ziaistan%20🇺🇸%20United%20States
 ss://2022-blake3-chacha20-poly1305:%2BSwuws7mvR4pbA6jXQMD2jNPg0A9xX%2FOzu%2BaHYTMdvg%3D@35.180.202.232:443#Ziaistan%20🇫🇷%20France
 ss://2022-blake3-chacha20-poly1305:%2BSwuws7mvR4pbA6jXQMD2jNPg0A9xX%2FOzu%2BaHYTMdvg%3D@35.181.49.158:443#Ziaistan%20🇫🇷%20France
 ss://2022-blake3-chacha20-poly1305:%2BSwuws7mvR4pbA6jXQMD2jNPg0A9xX%2FOzu%2BaHYTMdvg%3D@51.44.167.32:443#Ziaistan%20🇫🇷%20France
@@ -167,6 +165,7 @@ ss://2022-blake3-chacha20-poly1305:%2BSwuws7mvR4pbA6jXQMD2jNPg0A9xX%2FOzu%2BaHYT
 ss://2022-blake3-chacha20-poly1305:%2BSwuws7mvR4pbA6jXQMD2jNPg0A9xX%2FOzu%2BaHYTMdvg%3D@51.44.168.5:443#Ziaistan%20🇫🇷%20France
 ss://2022-blake3-chacha20-poly1305:%2BSwuws7mvR4pbA6jXQMD2jNPg0A9xX%2FOzu%2BaHYTMdvg%3D@52.47.205.24:443#Ziaistan%20🇫🇷%20France
 ss://2022-blake3-chacha20-poly1305:0COL6OP%2FTQ4tD6c%2Fhmrbec7Q61gODOEq6QnW9mrgSK4%3D@3.250.78.235:443#Ziaistan%20🇮🇪%20Ireland
+ss://2022-blake3-chacha20-poly1305:0F8GhH%2FjD27Oi%2BfaV0xw4cNcv7VVSaXr5ZWdUxEePhE%3D@3.254.102.136:443#Ziaistan%20🇮🇪%20Ireland
 ss://2022-blake3-chacha20-poly1305:0F8GhH%2FjD27Oi%2BfaV0xw4cNcv7VVSaXr5ZWdUxEePhE%3D@54.155.125.202:443#Ziaistan%20🇮🇪%20Ireland
 ss://2022-blake3-chacha20-poly1305:0F8GhH%2FjD27Oi%2BfaV0xw4cNcv7VVSaXr5ZWdUxEePhE%3D@54.75.68.43:443#Ziaistan%20🇮🇪%20Ireland
 ss://2022-blake3-chacha20-poly1305:0F8GhH%2FjD27Oi%2BfaV0xw4cNcv7VVSaXr5ZWdUxEePhE%3D@63.35.162.253:443#Ziaistan%20🇮🇪%20Ireland
@@ -221,6 +220,14 @@ ss://2022-blake3-chacha20-poly1305:8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y%3
 ss://2022-blake3-chacha20-poly1305:8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y%3D@8.211.14.247:443#Ziaistan%20🇩🇪%20Germany
 ss://2022-blake3-chacha20-poly1305:8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y%3D@8.211.33.153:443#Ziaistan%20🇩🇪%20Germany
 ss://2022-blake3-chacha20-poly1305:8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y%3D@8.211.38.164:443#Ziaistan%20🇩🇪%20Germany
+ss://2022-blake3-chacha20-poly1305:8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y%3D@8.211.50.195:443#Ziaistan%20🇩🇪%20Germany
+ss://2022-blake3-chacha20-poly1305:8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y%3D@8.211.51.108:443#Ziaistan%20🇩🇪%20Germany
+ss://2022-blake3-chacha20-poly1305:8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y%3D@8.211.56.98:443#Ziaistan%20🇩🇪%20Germany
+ss://2022-blake3-chacha20-poly1305:8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y%3D@8.211.57.86:443#Ziaistan%20🇩🇪%20Germany
+ss://2022-blake3-chacha20-poly1305:8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y%3D@8.220.90.125:443#Ziaistan%20🇩🇪%20Germany
+ss://2022-blake3-chacha20-poly1305:Cg2Dw4OhdBZhqbeO9ZTA3g%2FGk%2FAvsrYZGhAJeGnQIx4%3D@18.134.253.71:443?type=tcp#Ziaistan%20🇬🇧%20United%20Kingdom
+ss://2022-blake3-chacha20-poly1305:Cg2Dw4OhdBZhqbeO9ZTA3g%2FGk%2FAvsrYZGhAJeGnQIx4%3D@18.170.79.24:443#Ziaistan%20🇬🇧%20United%20Kingdom
+ss://2022-blake3-chacha20-poly1305:Cg2Dw4OhdBZhqbeO9ZTA3g%2FGk%2FAvsrYZGhAJeGnQIx4%3D@3.10.217.198:443#Ziaistan%20🇬🇧%20United%20Kingdom
 trojan://RYu8qCUwDP80Ts6d36977u6o0ea1qb0U@132.243.223.7:443?security=tls&alpn=h2&insecure=0&fp=chrome&type=grpc&serviceName=ajv&allowInsecure=0&sni=fl.global-cdn.org#Ziaistan%20🇺🇸%20United%20States
 trojan://SvCfTrojanbcdd0a945ddc@104.21.13.111:443/?type=ws&host=proxy.csctvawtfagent.com&path=/trojan-cf&security=tls&sni=proxy.csctvawtfagent.com&allowInsecure=1#Ziaistan%20🇺🇸%20United%20States
 trojan://Telegram-Config0plus@104.17.108.189:443?path=/ca-cl&security=tls&insecure=0&host=go.appsflyer.com.r3xxe.eu.cc&type=ws&allowInsecure=0&sni=go.appsflyer.com.r3xxe.eu.cc#Ziaistan%20🇺🇸%20United%20States
