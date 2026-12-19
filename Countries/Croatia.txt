@@ -1,3 +1,4 @@
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@82.47.142.9:19999#Ziaistan%20🇭🇷%20Croatia
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpSUzN0dmd5dUlnMUxxenEyRDdZYnZwc0JQN2FIQlZ4Zw@185.156.110.20:1080#Ziaistan%20🇭🇷%20Croatia
 trojan://7b3109586b86483e3cfbe7acf298df37@77.216.138.73:2083?alpn=h2,http/1.1&fp=chrome&sni=v.bitfabric.cam#Ziaistan%20🇭🇷%20Croatia
 trojan://humanity@213.182.199.137:443?path=/assignment&security=tls&alpn=http/1.1&insecure=0&host=www.pleadcourt.org&fp=chrome&type=ws&allowInsecure=0&sni=www.pleadcourt.org#Ziaistan%20🇭🇷%20Croatia
