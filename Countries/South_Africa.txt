@@ -1,8 +1,7 @@
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@185.230.230.16:52014?flow=xtls-rprx-vision&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#Ziaistan%20🇿🇦%20South%20Africa
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.230.230.18:19999#Ziaistan%20🇿🇦%20South%20Africa
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpYc3k4T3g0eU9WM3hMbHB4dGp6czNY@102.133.165.160:16233#Ziaistan%20🇿🇦%20South%20Africa
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTphZHVCOUhHeFFIakEyU0JNUmprSFg2@102.37.156.224:443#Ziaistan%20🇿🇦%20South%20Africa
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpZWTh4aDd5Um1IUW13cVdm@102.133.229.172:443#Ziaistan%20🇿🇦%20South%20Africa
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpxY1J1RkVyZ2RUU0l0QllO@40.123.248.115:443#Ziaistan%20🇿🇦%20South%20Africa
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpYc3k4T3g0eU9WM3hMbHB4dGp6czNY@102.133.165.160:16233#Ziaistan%20🇿🇦%20South%20Africa
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo5Nm11UktDc09yM1gzdXoz@20.164.203.152:443#Ziaistan%20🇿🇦%20South%20Africa
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTowSnRDZmpQSUhuTEN6RGlh@20.164.205.35:443#Ziaistan%20🇿🇦%20South%20Africa
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTozYU45WFV3aHZxMXVqbHNP@4.221.224.246:443#Ziaistan%20🇿🇦%20South%20Africa
@@ -10,6 +9,7 @@ ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpMWTk0Q0w4SG91VXdFUEYz@4.168.234.5:443#Ziaist
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpOSVJ5UkJKUzN0Rk40cnda@20.164.213.247:443#Ziaistan%20🇿🇦%20South%20Africa
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpVYmt5ckt2T3RmU2QyeFFi@20.164.220.189:443#Ziaistan%20🇿🇦%20South%20Africa
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpWTEdWcEs5bnBLYUZxQkxIY251OQ@102.165.20.38:8389#Ziaistan%20🇿🇦%20South%20Africa
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpZWTh4aDd5Um1IUW13cVdm@102.133.229.172:443#Ziaistan%20🇿🇦%20South%20Africa
 ss://YWVzLTI1Ni1nY206Q1RLOEdYRlFnS1lRRXJyZ2hQSmZaNnRr@102.165.47.134:47121#Ziaistan%20🇿🇦%20South%20Africa
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@161.123.241.15:19999#Ziaistan%20🇿🇦%20South%20Africa
 vless://20be5387-ac14-45ea-a9d5-9ceb89eb64da@196.240.6.120:443?mode=auto&security=tls&encryption=none&insecure=0&fp=chrome&type=xhttp&allowInsecure=0&sni=20be5387.ferrin.uk#Ziaistan%20🇿🇦%20South%20Africa
