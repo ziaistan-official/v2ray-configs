@@ -1,9 +1,8 @@
+vmess://eyJhZGQiOiIxODUuMjMwLjIzMC44IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoiMTI3MCIsInBzIjoiWmlhaXN0YW4g8J+Hv/Cfh6YgU291dGggQWZyaWNhIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@185.230.230.16:52014?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#Ziaistan%20🇿🇦%20South%20Africa
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@185.230.230.16:52014?flow=xtls-rprx-vision&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#Ziaistan%20🇿🇦%20South%20Africa
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTphZHVCOUhHeFFIakEyU0JNUmprSFg2@102.37.156.224:443#Ziaistan%20🇿🇦%20South%20Africa
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpxY1J1RkVyZ2RUU0l0QllO@40.123.248.115:443#Ziaistan%20🇿🇦%20South%20Africa
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpYc3k4T3g0eU9WM3hMbHB4dGp6czNY@102.133.165.160:16233#Ziaistan%20🇿🇦%20South%20Africa
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpZWTh4aDd5Um1IUW13cVdm@102.133.229.172:443#Ziaistan%20🇿🇦%20South%20Africa
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpxY1J1RkVyZ2RUU0l0QllO@40.123.248.115:443#Ziaistan%20🇿🇦%20South%20Africa
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo5Nm11UktDc09yM1gzdXoz@20.164.203.152:443#Ziaistan%20🇿🇦%20South%20Africa
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTowSnRDZmpQSUhuTEN6RGlh@20.164.205.35:443#Ziaistan%20🇿🇦%20South%20Africa
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTozYU45WFV3aHZxMXVqbHNP@4.221.224.246:443#Ziaistan%20🇿🇦%20South%20Africa
