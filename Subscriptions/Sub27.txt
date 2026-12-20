@@ -1,12 +1,3 @@
-vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@45.131.4.255:2083?path=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=site.check-looks.space&fp=chrome&type=ws&allowInsecure=0&sni=site.check-looks.space#Ziaistan%20🇳🇱%20Netherlands
-vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@45.131.4.255:2083?security=tls&encryption=none&insecure=0&host=site.check-looks.space&fp=chrome&type=ws&allowInsecure=0&sni=site.check-looks.space&path=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET#Ziaistan%20🇳🇱%20Netherlands
-vless://bd6f4e13-80fd-4dd6-8de8-21f23f8c4cdf@199.232.78.159:443?path=/&security=tls&encryption=none&host=pan1.global.ssl.fastly.net&type=ws&sni=default.ssl.fastly.net#Ziaistan%20🇺🇸%20United%20States
-vless://bd6f4e13-80fd-4dd6-8de8-21f23f8c4cdf@199.232.78.159:443?path=/?TELEGRAM-MARAMBASHI_MARAMBASHI_MARAMBASHI_MARAMBASHI_MARAMBASHI?ed=2048&security=tls&encryption=none&host=pan1.global.ssl.fastly.net&type=ws&sni=default.ssl.fastly.net#Ziaistan%20🇺🇸%20United%20States
-vless://bdc5e450-3e2d-4001-928e-e3bc6cecb249@104.21.8.201:2096?path=/hux9duzm54&security=tls&encryption=none&insecure=0&host=cdn.skyvora.app&fp=chrome&type=ws&allowInsecure=0&sni=cdn.skyvora.app#Ziaistan%20🇺🇸%20United%20States
-vless://bdc5e450-3e2d-4001-928e-e3bc6cecb249@172.67.130.159:2096?path=/hux9duzm54&security=tls&encryption=none&insecure=0&host=cdn.skyvora.app&fp=chrome&type=ws&allowInsecure=0&sni=cdn.skyvora.app#Ziaistan%20🇺🇸%20United%20States
-vless://be32aec6-9dde-4365-b574-2e0023462084@141.11.45.214:8080?path=/&security=none&encryption=none&host=net.hostingdata.ir&type=ws#Ziaistan%20🇳🇱%20Netherlands
-vless://be3960db-f339-0065-be7b-c1a130601141@213.193.255.206:443?security=reality&encryption=none&pbk=fYAeaCv2jMnzpu7WzQmx38eBRW43kEfpUqj_RwnVnEA&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=gb.cdn.cachefleet.com#Ziaistan%20🇳🇱%20Netherlands
-vless://be3960db-f339-0065-be7b-c1a130601141@213.193.255.206:443?security=reality&encryption=none&pbk=fYAeaCv2jMnzpu7WzQmx38eBRW43kEfpUqj_RwnVnEA&host=/?BIA_TELEGRAM@leviconfigs&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=gb.cdn.cachefleet.com#Ziaistan%20🇳🇱%20Netherlands
 vless://be3960db-f339-0065-be7b-c1a130601141@213.193.255.206:443?security=reality&encryption=none&pbk=fYAeaCv2jMnzpu7WzQmx38eBRW43kEfpUqj_RwnVnEA&host=/?JOIN_TELEGRAM@leviconfigs&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=gb.cdn.cachefleet.com#Ziaistan%20🇳🇱%20Netherlands
 vless://be3960db-f339-0065-be7b-c1a130601141@213.193.255.206:443?security=reality&encryption=none&pbk=fYAeaCv2jMnzpu7WzQmx38eBRW43kEfpUqj_RwnVnEA&host=/?JOIN_TELEGRAM@leviconfigs_leviconfigs&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=gb.cdn.cachefleet.com#Ziaistan%20🇳🇱%20Netherlands
 vless://be5851ff-9af5-45ea-b874-a0a035714114@104.27.66.214:8443?path=/admin.php&security=tls&alpn=h2,http/1.1&encryption=none&insecure=0&host=ratatouille.adaspoloandco.com&fp=chrome&type=ws&allowInsecure=0&sni=ratatouille.adaspoloandco.com#Ziaistan%20🇺🇸%20United%20States
@@ -40,8 +31,6 @@ vless://c43dd787-b10a-42cc-9209-8e0e8d3c385f@68.164.173.83:2083?security=none&fp
 vless://c43dd787-b10a-42cc-9209-8e0e8d3c385f@68.164.173.83:2083?security=none&serviceName=service-c0a9d9d7eb6d&type=grpc#Ziaistan%20🇺🇸%20United%20States
 vless://c46844ba-1ee9-4592-8a40-dd220390f597@2.27.26.148:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=aq-1.global-cdn.org&pbk=HKkU-5UanGjWdmX8E-EGulXMk1BnidkFsVveyyOlTg8&sid=90f9d05bf95cb335&fp=chrome&spx=/?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&type=tcp#Ziaistan%20🇬🇧%20United%20Kingdom
 vless://c46844ba-1ee9-4592-8a40-dd220390f597@2.27.26.148:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=aq-1.global-cdn.org&pbk=HKkU-5UanGjWdmX8E-EGulXMk1BnidkFsVveyyOlTg8&sid=90f9d05bf95cb335&fp=chrome&type=tcp#Ziaistan%20🇬🇧%20United%20Kingdom
-vless://c4b5963f-0767-4f89-bcd9-8cc1a980b4a9@fatht.netbazshop.ir:2083?encryption=none&security=tls&sni=ssl.netbazshop.ir&fp=chrome&type=xhttp&path=/&mode=stream-up&extra=%7B%22xPaddingBytes%22:%22100-1000%22,%22xPaddingObfsMode%22:true%7D#Ziaistan%20🇮🇷%20Iran
-vless://c4b5963f-0767-4f89-bcd9-8cc1a980b4a9@fatht.netbazshop.ir:2083?mode=stream-up&path=/&security=tls&encryption=none&extra=%7B%22xPaddingBytes%22:%22100-1000%22,%22xPaddingObfsMode%22:true%7D&insecure=0&fp=chrome&type=xhttp&allowInsecure=0&sni=ssl.netbazshop.ir#Ziaistan%20🇮🇷%20Iran
 vless://c4d352a6-5430-4257-ab43-45444f210b78@82.102.10.131:8445?security=reality&encryption=none&pbk=y2AdR-AYETSqAS-tSKEBfKvOPBe_ZOXSvij9ui6TDgg&headerType=none&fp=chrome&type=tcp&sni=www.microsoft.com&sid=3885dbc5bed9faae#Ziaistan%20🇬🇧%20United%20Kingdom
 vless://c4edb87e-8544-4fa4-bd1c-b0cda9a34b46@104.18.26.90:443?path=/ws#Ziaistan%20🇺🇸%20United%20States
 vless://c4f55769-67fe-4a97-a091-2863d8efc15e@185.156.110.20:880?security=&encryption=mlkem768x25519plus.native.0rtt.Jj83QW2a3F-Qxy1YVVjm63_xqdMtM1eeCBGwzSGVZVw&headerType=&type=tcp#Ziaistan%20🇭🇷%20Croatia
@@ -129,6 +118,15 @@ vless://cf39fab0-bb85-42cb-9945-2ad69d78e575@104.26.14.85:443?path=/GOrbEh&secur
 vless://cf39fab0-bb85-42cb-9945-2ad69d78e575@104.26.14.85:443?path=/GOrbEh&security=tls&encryption=none&insecure=0&host=rubifen.adaspoloandco.com&type=ws&allowInsecure=0&sni=rubifen.adaspoloandco.com#Ziaistan%20🇺🇸%20United%20States
 vless://cf39fab0-bb85-42cb-9945-2ad69d78e575@172.67.172.95:443?encryption=none&security=tls&sni=rubifen.adaspoloandco.com&fp=chrome&insecure=0&allowInsecure=0&type=ws&host=rubifen.adaspoloandco.com&path=/GOrbEh#Ziaistan%20🇺🇸%20United%20States
 vless://cf39fab0-bb85-42cb-9945-2ad69d78e575@173.245.49.157:443?encryption=none&security=tls&sni=rubifen.adaspoloandco.com&fp=chrome&insecure=0&allowInsecure=0&type=ws&host=rubifen.adaspoloandco.com&path=/GOrbEh#Ziaistan%20🇺🇸%20United%20States
+vless://cf39fab0-bb85-42cb-9945-2ad69d78e575@188.114.97.4:443?path=/GOrbEh#Ziaistan%20🇺🇸%20United%20States
+vless://cf39fab0-bb85-42cb-9945-2ad69d78e575@188.114.97.6:443?path=/GOrbEh#Ziaistan%20🇺🇸%20United%20States
+vless://cf39fab0-bb85-42cb-9945-2ad69d78e575@198.202.211.1:443?encryption=none&security=tls&sni=rubifen.adaspoloandco.com&fp=chrome&insecure=0&allowInsecure=0&type=ws&host=rubifen.adaspoloandco.com&path=/GOrbEh#Ziaistan%20🇺🇸%20United%20States
+vless://cf39fab0-bb85-42cb-9945-2ad69d78e575@51.38.127.93:443?path=/GOrbEh&security=tls&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=rubifen.adaspoloandco.com#Ziaistan%20🇩🇪%20Germany
+vless://cf39fab0-bb85-42cb-9945-2ad69d78e575@51.38.127.93:443?path=/GOrbEh&security=tls&encryption=none&insecure=0&type=ws&allowInsecure=0&sni=rubifen.adaspoloandco.com#Ziaistan%20🇩🇪%20Germany
+vless://cf63446e-f6b7-4d34-b7ed-d8648eeed0f7@104.21.74.8:443?encryption=none&security=tls&sni=vps.181110.xyz&fp=chrome&insecure=0&allowInsecure=0&type=ws&host=vps.181110.xyz&path=/cf63446e-vl#Ziaistan%20🇺🇸%20United%20States
+vless://cf63446e-f6b7-4d34-b7ed-d8648eeed0f7@104.21.80.209:443?encryption=none&security=tls&sni=vps.181110.xyz&fp=chrome&insecure=0&allowInsecure=0&type=ws&host=vps.181110.xyz&path=/cf63446e-vl#Ziaistan%20🇺🇸%20United%20States
+vless://cf63446e-f6b7-4d34-b7ed-d8648eeed0f7@162.159.160.22:443?encryption=none&security=tls&sni=vps.181110.xyz&fp=chrome&insecure=0&allowInsecure=0&type=ws&host=vps.181110.xyz&path=/cf63446e-vl#Ziaistan%20🇺🇸%20United%20States
+ss://Y2hhY2hhMjAtcG9seTEzMDU6azFkQk9tT0I0b3FpN1VtcDM3YTFiUQ@82.38.31.189:8080#Ziaistan%20🇬🇧%20United%20Kingdom
 ss://Y2hhY2hhMjAtcG9seTEzMDU6azFkQk9tT0I0b3FpN1VtcDM3YTFiUQ@82.38.31.220:8080#Ziaistan%20🇬🇧%20United%20Kingdom
 ss://Y2hhY2hhMjAtcG9seTEzMDU6b1pJb0E2OVE4eWhjUVY4a2EzUGEzQQ@82.38.31.46:8080#Ziaistan%20🇬🇧%20United%20Kingdom
 ss://Y2hhY2hhMjAtcG9seTEzMDU6b1pJb0E2OVE4eWhjUVY4a2EzUGEzQQ@82.38.31.61:8080#Ziaistan%20🇬🇧%20United%20Kingdom
@@ -218,9 +216,6 @@ ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.154:5555#Ziaistan%20🇯🇵%20Japan
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.217:5555#Ziaistan%20🇯🇵%20Japan
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.42:5555#Ziaistan%20🇯🇵%20Japan
 ss://YWVzLTI1Ni1nY206MTIzNDU2@9.2.4.5:6#Ziaistan%20🇺🇸%20United%20States
-ss://YWVzLTI1Ni1nY206MWVhZGQ0ZTRhMzdiNjYwMQ@45.8.158.176:10801#Ziaistan%20🇷🇺%20Russia
-ss://YWVzLTI1Ni1nY206NmIzOWFlMzIzNGRmZDY4Yg@185.22.155.162:10808#Ziaistan%20🇷🇺%20Russia
-ss://YWVzLTI1Ni1nY206RGRKcWpHQVE4UVp6Z1NPbjRyVS9LRzN6c05tK1NWckRFM3dNV3hWbEh0OD0@47.242.116.137:10612#Ziaistan%20🇭🇰%20Hong%20Kong
 trojan://de4dbc41-fe13-4498-b5b4-083e451270f6@89.116.46.68:443?path=/my-wbv&security=tls&insecure=0&host=zaintest.vuclip.com.cyylr.eu.cc&type=ws&allowInsecure=0&sni=zaintest.vuclip.com.cyylr.eu.cc#Ziaistan%20🇩🇪%20Germany
 trojan://humanity@104.18.35.86:443?path=/assignment&security=tls&alpn=http/1.1&fm=%7B%22tcp%22:%5B%7B%22type%22:%22fragment%22,%22settings%22:%7B%22packets%22:%22tlshello%22,%22lengths%22:%5B%220%22,%22104%22%5D%7D%7D%5D%7D&insecure=0&host=www.volumerOot.coM.&type=ws&allowInsecure=0&sni=www.volumerOot.coM.#Ziaistan%20🇺🇸%20United%20States
 trojan://humanity@104.18.9.83:443?path=/assignment&security=tls&insecure=0&host=www.calmlunch.com&type=ws&allowInsecure=0#Ziaistan%20🇺🇸%20United%20States
@@ -235,4 +230,3 @@ trojan://humanity@188.114.97.6:443?path=/assignment&security=tls&alpn=http/1.1&f
 trojan://humanity@188.114.97.6:443?path=/assignment&security=tls&alpn=http/1.1&insecure=0&host=www.trusteeforward.com&fp=chrome&ech=cloudflare-ech.com+udp://1.1.1.1&type=ws&allowInsecure=0&sni=www.trusteeforward.com#Ziaistan%20🇺🇸%20United%20States
 trojan://humanity@188.114.97.6:443?path=/assignment&security=tls&alpn=http/1.1&insecure=0&host=www.volumeroot.com&fp=chrome&ech=cloudflare-ech.com+udp://1.1.1.1&type=ws&allowInsecure=0&sni=www.volumeroot.com#Ziaistan%20🇺🇸%20United%20States
 trojan://humanity@188.114.97.6:443?path=/assignment&security=tls&fm=%7B%22tcp%22:%5B%7B%22type%22:%22fragment%22,%22settings%22:%7B%22packets%22:%22tlshello%22,%22lengths%22:%5B%220%22,%22104%22%5D%7D%7D%5D%7D&insecure=0&host=www.pleadcourt.org&type=ws&allowInsecure=0&sni=www.pleadcourt.org#Ziaistan%20🇺🇸%20United%20States
-trojan://humanity@188.114.97.6:443?path=/assignment&security=tls&insecure=0&host=www.calmloud.com&type=ws&allowInsecure=0&sni=www.calmloud.com#Ziaistan%20🇺🇸%20United%20States
