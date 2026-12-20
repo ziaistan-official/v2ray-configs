@@ -1,6 +1,4 @@
 vless://dca945d2-6d9b-434f-8754-3626a6a75e21@94.140.0.74:2087?path=/&security=tls&encryption=none&insecure=1&host=aza002.vaslbash.site&type=ws&allowInsecure=1&sni=aza002.vaslbash.site#Ziaistan%20🇦🇪%20United%20Arab%20Emirates
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@151.241.19.29:19999#Ziaistan%20🇦🇪%20United%20Arab%20Emirates
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@151.241.19.36:19999#Ziaistan%20🇦🇪%20United%20Arab%20Emirates
 vless://e9a26cdb-9557-4575-971b-49ce16f905ac@181.214.120.121:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A&security=reality&sid=eb3f70d5c2adb308&sni=anytype.io&type=tcp#Ziaistan%20🇦🇪%20United%20Arab%20Emirates
 vless://5b422ca3-79c1-489e-bf54-f9cfa937749d@31.59.169.9:8443?flow=xtls-rprx-vision&fp=chrome&pbk=5ZZ_TGKKm0MyxXKhzkjH3M-qp7I2sfm0HfyeBDD49W8&security=reality&sid=7f3a9c1e5b8d2460&sni=de1.seliora.ru#Ziaistan%20🇦🇪%20United%20Arab%20Emirates
 vless://d6f86ea2-e932-4ee8-aa54-e5203d42c173@31.57.211.76:8443?security=reality&encryption=none&pbk=fEhncEschVKaOwFN1EEOabwKqc-zaq_3MdHoxYNJim8&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=thumbs.larchstatic.com&sid=441f606393768ae4#Ziaistan%20🇦🇪%20United%20Arab%20Emirates
