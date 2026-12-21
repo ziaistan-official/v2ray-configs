@@ -25,6 +25,7 @@ Use individual countries or the [combined feed](https://raw.githubusercontent.co
 | Ziaistan 🇨🇾 Cyprus | <https://raw.githubusercontent.com/ziaistan-official/v2ray-configs/main/Countries/Cyprus.txt> |
 | Ziaistan 🇨🇿 Czechia | <https://raw.githubusercontent.com/ziaistan-official/v2ray-configs/main/Countries/Czechia.txt> |
 | Ziaistan 🇩🇰 Denmark | <https://raw.githubusercontent.com/ziaistan-official/v2ray-configs/main/Countries/Denmark.txt> |
+| Ziaistan 🇪🇬 Egypt | <https://raw.githubusercontent.com/ziaistan-official/v2ray-configs/main/Countries/Egypt.txt> |
 | Ziaistan 🇪🇪 Estonia | <https://raw.githubusercontent.com/ziaistan-official/v2ray-configs/main/Countries/Estonia.txt> |
 | Ziaistan 🇫🇮 Finland | <https://raw.githubusercontent.com/ziaistan-official/v2ray-configs/main/Countries/Finland.txt> |
 | Ziaistan 🇫🇷 France | <https://raw.githubusercontent.com/ziaistan-official/v2ray-configs/main/Countries/France.txt> |

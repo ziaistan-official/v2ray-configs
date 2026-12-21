@@ -1,5 +1,6 @@
 vless://a3f9d9b6-3ae4-4c47-9dbf-33b0a5c7f1a5@195.85.59.95:2082?encryption=none&security=none&type=ws&host=0210.uous1wog.workers.dev&path=%2F#Ziaistan%20🇨🇾%20Cyprus
 vless://dbf403f4-b871-4446-8712-675562dbbb7b@195.85.59.161:8080?encryption=none&security=none&type=ws&host=0221.enedrehd.workers.dev&path=%2F%3Fed%3D2560#Ziaistan%20🇨🇾%20Cyprus
+vmess://eyJhZGQiOiIxNTQuOTIuOS4xOTEiLCJhaWQiOjAsImhvc3QiOiIiLCJpZCI6ImRkNDFiNWNiLWI3MmUtNGE4Yy1jNzVhLTNlY2M5MjhkNmViMyIsIm5ldCI6IndzIiwicGF0aCI6Ii9ibHVlIiwicG9ydCI6ODAsInBzIjoiWmlhaXN0YW4g8J+HqPCfh74gQ3lwcnVzIiwidGxzIjoiIiwidHlwZSI6ImF1dG8iLCJzZWN1cml0eSI6ImF1dG8iLCJza2lwLWNlcnQtdmVyaWZ5Ijp0cnVlLCJzbmkiOiIifQ==
 vless://9fc340d7-a6c1-40fd-95a8-fbc015344dbf@45.83.84.66:880?security=&encryption=mlkem768x25519plus.native.0rtt.Jj83QW2a3F-Qxy1YVVjm63_xqdMtM1eeCBGwzSGVZVw&headerType=none&type=tcp#Ziaistan%20🇨🇾%20Cyprus
 vless://9fc340d7-a6c1-40fd-95a8-fbc015344dbf@45.83.84.66:880?security=&encryption=mlkem768x25519plus.native.0rtt.Jj83QW2a3F-Qxy1YVVjm63_xqdMtM1eeCBGwzSGVZVw&host=/?Telegram---@pirozi_ArGaP---@pirozi_ArGaP---@pirozi_ArGaP---@pirozi_ArGaP&headerType=none&type=tcp#Ziaistan%20🇨🇾%20Cyprus
 vmess://eyJhZGQiOiI0NS44My44NC42NiIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiJhMTU5YjQ0YS05M2JkLTRhNDMtYjMzNy1hZjQwOThiZjQ2MWQiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjY2MCIsInBzIjoiWmlhaXN0YW4g8J+HqPCfh74gQ3lwcnVzIiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6IiIsInR5cGUiOiJub25lIiwidiI6IjIifQ==
@@ -11,6 +12,5 @@ vless://e2f3ddd0-10f1-421f-b684-4c943986da65@45.86.61.133:443?security=reality&e
 vless://e2f3ddd0-10f1-421f-b684-4c943986da65@45.86.61.133:443?security=reality&encryption=none&pbk=GwjzHvbNB5Wn6Jj7E3WSc5pc32bjeJCvv9yf0ibDnRs&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=deepl.com&sid=15affa0af66dfc79#Ziaistan%20🇨🇾%20Cyprus
 ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw@213.169.137.214:989#Ziaistan%20🇨🇾%20Cyprus
 ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw@213.169.137.221:989#Ziaistan%20🇨🇾%20Cyprus
-vless://3dbd2e43-dd29-40ba-aead-3ed188c8406c@185.249.153.251:443?path=%2Fvless-ws&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=tobsec.pro&fp=firefox&type=ws&allowInsecure=0&sni=tobsec.pro#Ziaistan%20🇨🇾%20Cyprus
 vless://f4ade6db-3c64-4939-9f32-788b87a9392f@185.71.219.128:80?path=/&security=&encryption=none&host=play.google.com&type=ws#Ziaistan%20🇨🇾%20Cyprus
 vless://f4ade6db-3c64-4939-9f32-788b87a9392f@185.71.219.128:8443?security=reality&encryption=none&pbk=yrKUxdxmj4Z5ECKB70SuqjmmjY7KUOtTL9-uWmKLqDw&headerType=none&fp=chrome&spx=/a7a0095c32ef80b&type=tcp&sni=youtubekids.com&sid=26f54a3aeec766#Ziaistan%20🇨🇾%20Cyprus
