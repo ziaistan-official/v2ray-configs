@@ -1,8 +1,4 @@
 ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw@37.235.52.112:989#Ziaistan%20🇨🇱%20Chile
 trojan://4e9ba37c-f557-4f30-9603-7be27810b617@152.175.12.244:55619?allowInsecure=1&sni=www.biliimg.com#Ziaistan%20🇨🇱%20Chile
-trojan://9a08e96f-d240-4464-aa11-9303fe9af3bf@152.175.12.244:55619?allowInsecure=1&sni=www.biliimg.com#Ziaistan%20🇨🇱%20Chile
-trojan://ca51d8ac-3ad4-4266-b038-bfc478c068d5@152.175.12.244:55619?allowInsecure=1&sni=www.biliimg.com#Ziaistan%20🇨🇱%20Chile
-trojan://e9e6f86b-d4fe-4f3a-9d4a-d2cf7e0febc1@152.175.12.244:55619?allowInsecure=1&sni=www.biliimg.com#Ziaistan%20🇨🇱%20Chile
-trojan://eadc39f6-48cf-4f35-b786-7d8606bb01a8@152.175.12.244:55619?allowInsecure=1&sni=www.biliimg.com#Ziaistan%20🇨🇱%20Chile
 vmess://eyJ2IjoiMiIsInBzIjoiWmlhaXN0YW4g8J+HqPCfh7EgQ2hpbGUiLCJhZGQiOiIxNzAuMjM5Ljg2LjE3NiIsInBvcnQiOjQwNzA4LCJpZCI6IjUzMDA1YWM4LWVlZDEtNGUzMi04MTgzLTcxNTJlMDk5ODc3YSIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0Ijoid3MiLCJ0eXBlIjoibm9uZSIsImhvc3QiOiIiLCJwYXRoIjoiL2Fya2k/VEVMRUdSQU0tLUIySHViLUIySHViLUIySHViLUIySHViLUIySHViLUIySHViLUIySHViLUIySHViLUIySHViLUIySHViLS1URUxFR1JBTT9lZD0yMDQ4IiwidGxzIjoiIiwic25pIjoiIiwiYWxwbiI6IiIsImZwIjoiIn0=
 vmess://eyJhZGQiOiIxNzAuMjM5Ljg2LjE3NiIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiI1MzAwNWFjOC1lZWQxLTRlMzItODE4My03MTUyZTA5OTg3N2EiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ3cyIsInBhdGgiOiIvYXJraT9lZD0yMDQ4IiwicG9ydCI6NDA3MDgsInBzIjoiWmlhaXN0YW4g8J+HqPCfh7EgQ2hpbGUiLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoibm9uZSIsInR5cGUiOiJub25lIiwidiI6IjIiLCJuYW1lIjoiQ0wg8J+HqPCfh7EgfCBAUmF5ZGlrYWx4IHwgRDBBNTU5In0=
