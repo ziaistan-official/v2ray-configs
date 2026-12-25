@@ -5,7 +5,6 @@ vless://c934b37d-f794-4b7d-a590-13f736ea5cab@31.57.24.177:443?mode=packet-up&pat
 vless://d6f86ea2-e932-4ee8-aa54-e5203d42c173@31.57.211.76:8443?security=reality&encryption=none&pbk=fEhncEschVKaOwFN1EEOabwKqc-zaq_3MdHoxYNJim8&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=thumbs.larchstatic.com&sid=441f606393768ae4#Ziaistan%20🇦🇪%20United%20Arab%20Emirates
 vless://965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0@95.174.68.188:14430?sni=95.174.68.188&type=ws&host=95.174.68.188&path=/vless#Ziaistan%20🇦🇪%20United%20Arab%20Emirates
 vmess://eyJhZGQiOiI4OS4zMS4xMjAuMTkyIiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjQ0NTM3NTk1LTljY2MtNGI4My04OTM2LTVmOWFkMzIyOTAxOSIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0Ijo0NDMsInBzIjoiWmlhaXN0YW4g8J+HpvCfh6ogVW5pdGVkIEFyYWIgRW1pcmF0ZXMiLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoiIiwidHlwZSI6IiIsInYiOiIyIiwibmFtZSI6IkFFIPCfh6bwn4eqIHwgQFJheWRpa2FseCB8IEU0NDExQSJ9
-vless://39947382-3212-41c9-bc3a-589574ac8b23@84.235.244.108:22573?sni=uae.unixzone.us&type=ws&host=uae.unixzone.us&path=/#Ziaistan%20🇦🇪%20United%20Arab%20Emirates
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTowZUM0WkJ2U3RPZ1FFelRwQ1lqV041@217.60.249.112:443#Ziaistan%20🇦🇪%20United%20Arab%20Emirates
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpHIXlCd1BXSDNWYW8@217.138.193.6:808#Ziaistan%20🇦🇪%20United%20Arab%20Emirates
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpHIXlCd1BXSDNWYW8@217.138.193.6:812#Ziaistan%20🇦🇪%20United%20Arab%20Emirates
