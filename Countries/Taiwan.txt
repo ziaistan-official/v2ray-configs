@@ -1,4 +1,5 @@
-vless://1e8ba274-ed2a-4374-bab9-e0f4372af9a7@103.118.210.62:25812?encryption=none&type=grpc&security=reality&sni=nl.jetstoreapp.ru&pbk=YgSLUN90ily6rmi8gSpA1OsjBbLQwr37ENxuQEtvlk4&sid=c14e067061c051e4&fp=chrome&serviceName=ef908d70dd07#Ziaistan%20🇹🇼%20Taiwan
+vless://1e8ba274-ed2a-4374-bab9-e0f4372af9a7@103.118.210.62:25812?mode=gun&security=reality&encryption=none&pbk=YgSLUN90ily6rmi8gSpA1OsjBbLQwr37ENxuQEtvlk4&fp=chrome&type=grpc&serviceName=ef908d70dd07&sni=nl.jetstoreapp.ru&sid=c14e067061c051e4#Ziaistan%20🇹🇼%20Taiwan
+vless://1e8ba274-ed2a-4374-bab9-e0f4372af9a7@103.118.210.62:25812?security=reality&encryption=none&pbk=YgSLUN90ily6rmi8gSpA1OsjBbLQwr37ENxuQEtvlk4&fp=chrome&type=grpc&serviceName=ef908d70dd07&sni=nl.jetstoreapp.ru&sid=c14e067061c051e4#Ziaistan%20🇹🇼%20Taiwan
 ss://YWVzLTI1Ni1nY206OG42cHdBY3JydjJwajZ0RlkycDNUYlE2@2.58.242.157:33992#Ziaistan%20🇹🇼%20Taiwan
 ss://YWVzLTI1Ni1nY206OG42cHdBY3JydjJwajZ0RlkycDNUYlE2@2.58.242.43:33992#Ziaistan%20🇹🇼%20Taiwan
 ss://YWVzLTI1Ni1nY206eHBRd3lWNFc1RmRBNk5NQU5KSng3M1VT@2.58.241.45:38033#Ziaistan%20🇹🇼%20Taiwan

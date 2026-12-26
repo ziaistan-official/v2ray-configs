@@ -25,7 +25,6 @@ vmess://eyJhZGQiOiIxNTcuMjU0LjI1MS4xNyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiaG9zdCI6IiIs
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.109.228.53:19999#Ziaistan%20🇫🇷%20France
 trojan://humanity@172.67.180.92:443?security=tls&sni=www.multiplydose.com&type=ws&host=www.multiplydose.com&path=%2Fassignment#Ziaistan%20🇺🇸%20United%20States
 vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@51.158.206.34:23576?security=reality&encryption=none&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=fuck.rkn&sid=01#Ziaistan%20🇳🇱%20Netherlands
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.92.58.25:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=/%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=random&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#Ziaistan%20🇺🇸%20United%20States
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.153.62.188:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#Ziaistan%20🇬🇧%20United%20Kingdom
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo4ZTRjM2lzb3Z3OHBqbmc0@57.131.21.102:8080#Ziaistan%20🇫🇷%20France
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@79.127.184.101:19999#Ziaistan%20🇨🇭%20Switzerland
@@ -61,13 +60,10 @@ ss://2022-blake3-chacha20-poly1305:8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y%3
 ss://2022-blake3-chacha20-poly1305:8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y%3D@8.209.115.219:443#Ziaistan%20🇩🇪%20Germany
 ss://2022-blake3-chacha20-poly1305:8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y%3D@8.211.63.223:443#Ziaistan%20🇩🇪%20Germany
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.14.94:5555#Ziaistan%20🇯🇵%20Japan
-ss://2022-blake3-chacha20-poly1305:8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y%3D@47.254.141.39:443#Ziaistan%20🇩🇪%20Germany
 ss://2022-blake3-chacha20-poly1305:8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y%3D@47.254.144.142:443#Ziaistan%20🇩🇪%20Germany
 ss://2022-blake3-chacha20-poly1305:8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y%3D@8.211.48.252:443#Ziaistan%20🇩🇪%20Germany
-ss://2022-blake3-chacha20-poly1305:8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y%3D@3.127.220.86:443#Ziaistan%20🇩🇪%20Germany
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp5U0drR2hyMnNLSFY@23.162.152.245:443#Ziaistan%20🇫🇷%20France
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.205:8080#Ziaistan%20🇬🇧%20United%20Kingdom
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.221.90:5555#Ziaistan%20🇯🇵%20Japan
 ss://YWVzLTI1Ni1nY206RGdNeXdYS3FvakhYZXVYWThoT0phWUdQRmNqd2VDSUplRDVjZGcvY1VVWT0@213.176.92.148:40647#Ziaistan%20🇸🇪%20Sweden
 trojan://cEfvn-AQ3hGp2sM1-9pj6qpn-VX8qgj5@31.76.102.62:443?security=reality&pbk=yAJlHrab9FWfz9f6Ya4xsBaBjnPytEQFqpVgs1aPHB0&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=chrome&type=tcp&sni=static.anmbl.com&sid=43dcff53849b81e6#Ziaistan%20🇬🇧%20United%20Kingdom
 vless://2818bf9f-edde-4fe2-aeb0-dd76ab33abb5@aws52-f20e.ir-learn.com:443/?type=ws&encryption=none&flow=&path=/Cpanel/Api/Logs/key=ia27a37ly3zhw4mimwjrbihd380fq704xnto3kdu6g4xk1d4gm5fe8e82k41me1q&security=tls&sni=aws52-f20e.ir-learn.com&alpn=http/1.1&fp=chrome#Ziaistan%20🇺🇸%20United%20States
@@ -85,6 +81,7 @@ vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@64.204.147.151:52014?security=reali
 vless://81cd8b38-b317-486b-a69c-2f826a37554e@195.123.221.36:443?security=reality&encryption=none&pbk=VipZwLaadvfQx9wOY2H7YdTInaxy51QW56Bmfe2KQ24&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=gateway.icloud.com&sid=946d06b6b1377d54#Ziaistan%20🇳🇱%20Netherlands
 vmess://eyJhZGQiOiIxMzQuMTk1LjE5Ni4yMTEiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6Ii8/VGVsZWdyYW0tLS1QTEFOQl9ORVQtLS1QTEFOQl9ORVQtLS1QTEFOQl9ORVQtLS1QTEFOQl9ORVQiLCJpZCI6ImY4YzhkYzNkLTBkMzctNDZiMC04YjM0LWE3MjMyODgyZmNmZSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwY3MiOiIiLCJwb3J0IjoiMTgwMDAiLCJwcyI6IlppYWlzdGFuIPCfh6jwn4emIENhbmFkYSIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoiIiwidiI6IjIiLCJ2Y24iOiIifQ==
 vmess://eyJhZGQiOiIzOC4xMTAuMS4yNDYiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6Ii8/VGVsZWdyYW0tLS1QTEFOQl9ORVQtLS1QTEFOQl9ORVQtLS1QTEFOQl9ORVQtLS1QTEFOQl9ORVQiLCJpZCI6ImY4YzhkYzNkLTBkMzctNDZiMC04YjM0LWE3MjMyODgyZmNmZSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwY3MiOiIiLCJwb3J0IjoiMTgwMDAiLCJwcyI6IlppYWlzdGFuIPCfh7rwn4e4IFVuaXRlZCBTdGF0ZXMiLCJzY3kiOiJhdXRvIiwic25pIjoiMzguMTEwLjEuMjQ2IiwidGxzIjoibm9uZSIsInR5cGUiOiJub25lIiwidiI6IjIiLCJ2Y24iOiIifQ==
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@142.202.48.23:19999#Ziaistan%20🇺🇸%20United%20States
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@15.204.109.149:19999#Ziaistan%20🇺🇸%20United%20States
 vless://5cddd303-5908-4838-b90f-edc5044ff969@179.253.160.51:8443?security=reality&encryption=none&pbk=ilbq6Njk7yI7eFVcESkLcZoO3XGoalnQpDXY1AjYekE&headerType=none&fp=edge&type=tcp&flow=xtls-rprx-vision&sni=nl20.zelviroi.org&sid=d81829213f791f06#Ziaistan%20🇧🇷%20Brazil
 vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@b555a3t.de17.dunmore.icu:443?security=reality&encryption=none&pbk=IVZ-JmJkXnYqO7wRyaQC-fia2pP0Y9gwVbcuuEc7tnA&headerType=none&fp=firefox&type=tcp&sni=b555a3t.de17.dunmore.icu&sid=d27691e9594ce748&host=/%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET#Ziaistan%20🇳🇱%20Netherlands
@@ -102,11 +99,10 @@ vless://109fe686-024c-48cf-8f74-6a8e938a0464@91.107.175.106:443?alpn=h2%2Chttp%2
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@151.242.31.25:52014?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#Ziaistan%20🇰🇷%20South%20Korea
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@64.204.147.25:52014?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#Ziaistan%20🇺🇸%20United%20States
 vmess://eyJhZGQiOiI2Ny4yMjAuOTUuMyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiJmOGM4ZGMzZC0wZDM3LTQ2YjAtOGIzNC1hNzIzMjg4MmZjZmUiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjE4MDAwIiwicHMiOiJaaWFpc3RhbiDwn4e68J+HuCBVbml0ZWQgU3RhdGVzIiwic2N5Ijoibm9uZSIsInNuaSI6IiIsInRscyI6IiIsInR5cGUiOiJub25lIiwidiI6IjIifQ==
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpmTTdGYkQ4VFJ1ODlUc3dBanBzSzZ5aDhPWEs4dDh5Xw@octpus.qavmuk.ir:2095#Ziaistan%20🇮🇷%20Iran
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.46:8080#Ziaistan%20🇬🇧%20United%20Kingdom
 vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@51.158.206.26:23576?security=reality&encryption=none&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=fuck.rkn&sid=01&host=/%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET#Ziaistan%20🇳🇱%20Netherlands
 vmess://eyJhZGQiOiIxODYuMjQxLjExMi4zMiIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiJiYWRmM2RhZC05NzAwLTQzZDUtYmM5Zi04M2JlN2Q5MzcxZTAiLCJuZXQiOiJ3cyIsInBhdGgiOiIvdGVzdCIsInBvcnQiOiIxMzAxMiIsInBzIjoiWmlhaXN0YW4g8J+HuvCfh7ggVW5pdGVkIFN0YXRlcyIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoiIiwidiI6IjIifQ==
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@167.17.64.175:19999#Ziaistan%20🇫🇷%20France
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@167.17.64.175:19999#Ziaistan%20🇺🇸%20United%20States
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@69.30.254.115:19999#Ziaistan%20🇺🇸%20United%20States
 vless://7053cfb4-ecff-486a-8ce0-75dd2c93af91@31.57.107.198:443?security=reality&encryption=none&pbk=DmL9YlIMXws5PRuDhVsg383cgWfSBG9hfFOdmUQV-Tg&headerType=none&fp=chrome&spx=%2F3599c6c7275d923&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=fda41b769ee9#Ziaistan%20🇦🇪%20United%20Arab%20Emirates
 vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@212.24.109.127:443?security=reality&sni=bdc5a0t.lt4.h1clayd.click&type=tcp&fp=firefox&pbk=I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo&sid=0b7a02ad3ef5b4e3#Ziaistan%20🇱🇹%20Lithuania
