@@ -1,1 +1,2 @@
 vless://1lpxy6haqm@45.15.167.13:443?security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=1lpxy6haqm-451516713-direct.zamam.co#Ziaistan%20🇱🇮%20Liechtenstein
+vmess://eyJhZGQiOiI0NS4xNS4xNjcuODMiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiZTE2MmE0MjYtYjNjMC00OTIyLWJiZjEtNzkxMjFiOTIwNTQ5IiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOiI2NjAiLCJwcyI6IlppYWlzdGFuIPCfh7Hwn4euIExpZWNodGVuc3RlaW4iLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoiIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9
