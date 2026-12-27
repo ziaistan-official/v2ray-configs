@@ -43,6 +43,7 @@ Use individual countries or the [combined feed](https://raw.githubusercontent.co
 | Ziaistan 🇮🇹 Italy | <https://raw.githubusercontent.com/ziaistan-official/v2ray-configs/main/Countries/Italy.txt> |
 | Ziaistan 🇯🇵 Japan | <https://raw.githubusercontent.com/ziaistan-official/v2ray-configs/main/Countries/Japan.txt> |
 | Ziaistan 🇰🇿 Kazakhstan | <https://raw.githubusercontent.com/ziaistan-official/v2ray-configs/main/Countries/Kazakhstan.txt> |
+| Ziaistan 🇰🇼 Kuwait | <https://raw.githubusercontent.com/ziaistan-official/v2ray-configs/main/Countries/Kuwait.txt> |
 | Ziaistan 🇱🇻 Latvia | <https://raw.githubusercontent.com/ziaistan-official/v2ray-configs/main/Countries/Latvia.txt> |
 | Ziaistan 🇱🇮 Liechtenstein | <https://raw.githubusercontent.com/ziaistan-official/v2ray-configs/main/Countries/Liechtenstein.txt> |
 | Ziaistan 🇱🇹 Lithuania | <https://raw.githubusercontent.com/ziaistan-official/v2ray-configs/main/Countries/Lithuania.txt> |
