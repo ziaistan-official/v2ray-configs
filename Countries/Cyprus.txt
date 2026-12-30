@@ -1,12 +1,12 @@
-vless://dbf403f4-b871-4446-8712-675562dbbb7b@195.85.59.161:8080?encryption=none&security=none&type=ws&host=0221.enedrehd.workers.dev&path=%2F%3Fed%3D2560#Ziaistan%20🇨🇾%20Cyprus
-vless://a3f9d9b6-3ae4-4c47-9dbf-33b0a5c7f1a5@195.85.59.95:2082?encryption=none&security=none&type=ws&host=0210.uous1wog.workers.dev&path=%2F#Ziaistan%20🇨🇾%20Cyprus
 vmess://eyJhZGQiOiIxNTQuOTIuOS4xNzciLCJhaWQiOjAsImhvc3QiOiIiLCJpZCI6ImRkNDFiNWNiLWI3MmUtNGE4Yy1jNzVhLTNlY2M5MjhkNmViMyIsIm5ldCI6IndzIiwicGF0aCI6Ii9ibHVlIiwicG9ydCI6ODAsInBzIjoiWmlhaXN0YW4g8J+HqPCfh74gQ3lwcnVzIiwidGxzIjoiIiwidHlwZSI6ImF1dG8iLCJzZWN1cml0eSI6ImF1dG8iLCJza2lwLWNlcnQtdmVyaWZ5Ijp0cnVlLCJzbmkiOiIifQ==
+vless://a3f9d9b6-3ae4-4c47-9dbf-33b0a5c7f1a5@195.85.59.95:2082?encryption=none&security=none&type=ws&host=0210.uous1wog.workers.dev&path=%2F#Ziaistan%20🇨🇾%20Cyprus
+vless://dbf403f4-b871-4446-8712-675562dbbb7b@195.85.59.161:8080?encryption=none&security=none&type=ws&host=0221.enedrehd.workers.dev&path=%2F%3Fed%3D2560#Ziaistan%20🇨🇾%20Cyprus
 vless://c3b671ab-3673-4ec9-9a98-e027401c8e08@45.86.67.8:8444?security=reality&encryption=none&pbk=00OTJZ6FoqHVoluWjZHLDrD_BOcV-RVJd_KWfW98lmo&fp=chrome&type=grpc&serviceName=grpcsvc&sni=ger.crovani.com&sid=d49c146bda2b5eb1#Ziaistan%20🇨🇾%20Cyprus
-vless://7f2d908f-9773-42fd-be7d-7c7ccc6682d7@103.27.157.212:8443?mode=packet-up&path=/connect&security=tls&encryption=none&insecure=0&fp=chrome&type=xhttp&allowInsecure=0&sni=de1.relaysurf.icu#Ziaistan%20🇨🇾%20Cyprus
-vless://7f2d908f-9773-42fd-be7d-7c7ccc6682d7@103.27.157.217:8443?mode=packet-up&path=/connect&security=tls&alpn=h2,http/1.1&encryption=none&insecure=0&host=103.27.157.217&type=xhttp&allowInsecure=0&sni=de2.relayhub.icu#Ziaistan%20🇨🇾%20Cyprus
+vless://7f2d908f-9773-42fd-be7d-7c7ccc6682d7@103.27.157.221:8443?mode=packet-up&path=/connect&security=tls&alpn=h2,http/1.1&encryption=none&insecure=0&type=xhttp&allowInsecure=0&sni=de2.relayhub.icu#Ziaistan%20🇨🇾%20Cyprus
 vless://7f2d908f-9773-42fd-be7d-7c7ccc6682d7@103.27.157.226:8443?alpn=h2,http/1.1&encryption=none&fp=chrome&host=103.27.157.226&mode=packet-up&path=/connect&security=tls&sni=de3.relaysurf.icu&type=xhttp#Ziaistan%20🇨🇾%20Cyprus
 vless://7f2d908f-9773-42fd-be7d-7c7ccc6682d7@103.27.157.226:8443?encryption=none&fp=chrome&mode=packet-up&path=/connect&security=tls&sni=de3.relaysurf.icu&type=xhttp#Ziaistan%20🇨🇾%20Cyprus
-vless://7f2d908f-9773-42fd-be7d-7c7ccc6682d7@103.27.157.221:8443?mode=packet-up&path=/connect&security=tls&alpn=h2,http/1.1&encryption=none&insecure=0&type=xhttp&allowInsecure=0&sni=de2.relayhub.icu#Ziaistan%20🇨🇾%20Cyprus
+vless://7f2d908f-9773-42fd-be7d-7c7ccc6682d7@103.27.157.217:8443?mode=packet-up&path=/connect&security=tls&alpn=h2,http/1.1&encryption=none&insecure=0&host=103.27.157.217&type=xhttp&allowInsecure=0&sni=de2.relayhub.icu#Ziaistan%20🇨🇾%20Cyprus
+vless://7f2d908f-9773-42fd-be7d-7c7ccc6682d7@103.27.157.212:8443?mode=packet-up&path=/connect&security=tls&encryption=none&insecure=0&fp=chrome&type=xhttp&allowInsecure=0&sni=de1.relaysurf.icu#Ziaistan%20🇨🇾%20Cyprus
 vless://e2f3ddd0-10f1-421f-b684-4c943986da65@45.86.61.133:443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=deepl.com&fp=chrome&pbk=GwjzHvbNB5Wn6Jj7E3WSc5pc32bjeJCvv9yf0ibDnRs&sid=15affa0af66dfc79&type=tcp&headerType=none#Ziaistan%20🇨🇾%20Cyprus
 ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw@213.169.137.214:989#Ziaistan%20🇨🇾%20Cyprus
 ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw@213.169.137.221:989#Ziaistan%20🇨🇾%20Cyprus
