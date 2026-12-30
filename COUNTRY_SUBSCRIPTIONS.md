@@ -13,7 +13,6 @@ Use individual countries or the [combined feed](https://raw.githubusercontent.co
 | Ziaistan 🇦🇿 Azerbaijan | <https://raw.githubusercontent.com/ziaistan-official/v2ray-configs/main/Countries/Azerbaijan.txt> |
 | Ziaistan 🇧🇾 Belarus | <https://raw.githubusercontent.com/ziaistan-official/v2ray-configs/main/Countries/Belarus.txt> |
 | Ziaistan 🇧🇪 Belgium | <https://raw.githubusercontent.com/ziaistan-official/v2ray-configs/main/Countries/Belgium.txt> |
-| Ziaistan 🇧🇿 Belize | <https://raw.githubusercontent.com/ziaistan-official/v2ray-configs/main/Countries/Belize.txt> |
 | Ziaistan 🇧🇦 Bosnia and Herzegovina | <https://raw.githubusercontent.com/ziaistan-official/v2ray-configs/main/Countries/Bosnia_And_Herzegovina.txt> |
 | Ziaistan 🇧🇷 Brazil | <https://raw.githubusercontent.com/ziaistan-official/v2ray-configs/main/Countries/Brazil.txt> |
 | Ziaistan 🇧🇬 Bulgaria | <https://raw.githubusercontent.com/ziaistan-official/v2ray-configs/main/Countries/Bulgaria.txt> |
