@@ -1,9 +1,4 @@
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@67.220.67.58:19999#Ziaistan%20🇺🇸%20United%20States
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@140.150.199.42:19999#Ziaistan%20🇺🇸%20United%20States
-vless://9b2e4d11-5c3a-4f88-a201-7e6d4b3c9f55@188.114.97.3:443?encryption=none&security=tls&sni=addition-charming-book-twist.trycloudflare.com&fp=chrome&alpn=http%2F1.1&type=ws&host=addition-charming-book-twist.trycloudflare.com&path=/%40SafeV2ray/%40SafeV2ray/%40SafeV2ray#Ziaistan%20🇺🇸%20United%20States
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.40.57.134:19999#Ziaistan%20🇺🇸%20United%20States
-vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@15.204.97.219:23576?security=reality&encryption=none&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=fuck.rkn#Ziaistan%20🇺🇸%20United%20States
-vless://9b2e4d11-5c3a-4f88-a201-7e6d4b3c9f55@188.114.97.7:443?encryption=none&security=tls&sni=assessments-commissioner-romantic-governor.trycloudflare.com&fp=chrome&alpn=http%2F1.1&type=ws&host=assessments-commissioner-romantic-governor.trycloudflare.com&path=/%40SafeV2ray/%40SafeV2ray/%40SafeV2ray#Ziaistan%20🇺🇸%20United%20States
-vmess://eyJhZGQiOiI4NS45Ljk4LjEwNSIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiZ2VybWFueWlyYW4ubWFyemFiYXJ2YW5hLmNvbSIsImlkIjoiMTk4YzUxMjctZDM2Ny0zMzZhLTc0NWEtNzQwNWI3YjQ4YWZkIiwiaW5zZWN1cmUiOiIwIiwibmV0Ijoid3MiLCJwYXRoIjoiLyIsInBjcyI6IiIsInBvcnQiOiI0NDU1IiwicHMiOiJaaWFpc3RhbiDwn4eu8J+HtyBJcmFuIiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6IiIsInR5cGUiOiItLS0iLCJ2IjoiMiIsInZjbiI6IiJ9
-vmess://eyJhZGQiOiI4NS45Ljk4LjEwNSIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiZ2VybWFueWlyYW4ubWFyemFiYXJ2YW5hLmNvbSIsImlkIjoiMTk4YzUxMjctZDM2Ny0zMzZhLTc0NWEtNzQwNWI3YjQ4YWZkIiwiaW5zZWN1cmUiOiIxIiwibmV0Ijoid3MiLCJwYXRoIjoiLyIsInBvcnQiOiI0NDU1IiwicHMiOiJaaWFpc3RhbiDwn4eu8J+HtyBJcmFuIiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6IiIsInR5cGUiOiItLS0iLCJ2IjoiMiJ9
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.191:8080#Ziaistan%20🇬🇧%20United%20Kingdom
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@151.242.31.189:19999#Ziaistan%20🇩🇪%20Germany
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@64.204.147.207:19999#Ziaistan%20🇩🇪%20Germany
+vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.97.6:2083?security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=site.check-looks.space&fp=chrome&type=ws&allowInsecure=0&sni=site.check-looks.space#Ziaistan%20🇺🇸%20United%20States
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo1Mm9qN1RmV3dZSUg3SWhzUzVUUjhi@82.38.31.195:8080#Ziaistan%20🇬🇧%20United%20Kingdom
